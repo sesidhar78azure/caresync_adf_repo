@@ -11,15 +11,6 @@
 		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
 			"value": "https://caresyncdemo-keyvault.vault.azure.net/"
 		},
-		"LS_PostgreSql1_properties_typeProperties_server": {
-			"value": "ep-rapid-lab-bil9eza9-pooler.c-5.ap-southeast-1.aws.neon.tech"
-		},
-		"LS_PostgreSql1_properties_typeProperties_database": {
-			"value": "neondb"
-		},
-		"LS_PostgreSql1_properties_typeProperties_username": {
-			"value": "neondb_owner"
-		},
 		"LS_AzureSqlDatabase_properties_typeProperties_server": {
 			"value": "caresync-server-demonew.database.windows.net"
 		},
@@ -28,6 +19,15 @@
 		},
 		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
 			"value": "admin_caresync"
+		},
+		"LS_PostgreSql1_properties_typeProperties_server": {
+			"value": "ep-rapid-lab-bil9eza9-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql1_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql1_properties_typeProperties_username": {
+			"value": "neondb_owner"
 		},
 		"containerUri": {
 			"value": ""
