@@ -4,6 +4,7 @@
 		"activities": [
 			{
 				"name": "Copy data1",
+				"description": "This is copy data activity is for testing purpose to connect the source db",
 				"type": "Copy",
 				"dependsOn": [],
 				"policy": {
