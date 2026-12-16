@@ -6,7 +6,7 @@
 				"type": "string",
 				"value": "DEV"
 			},
-			"EMAIL_RECEIPENT": {
+			"email_receipent": {
 				"type": "string",
 				"value": "sesidhar78azure@gmail.com"
 			},
