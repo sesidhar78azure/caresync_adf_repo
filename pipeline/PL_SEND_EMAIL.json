@@ -46,7 +46,7 @@
 				}
 			},
 			{
-				"name": "Prepare email body Footer ",
+				"name": "Prepare email body Footer",
 				"type": "SetVariable",
 				"dependsOn": [],
 				"policy": {
@@ -128,7 +128,7 @@
 						]
 					},
 					{
-						"activity": "Prepare email body Footer ",
+						"activity": "Prepare email body Footer",
 						"dependencyConditions": [
 							"Succeeded"
 						]
